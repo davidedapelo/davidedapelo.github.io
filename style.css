@@ -407,3 +407,10 @@ h3 {
     gap: 14px;
   }
 }
+
+/* Compact homepage headline */
+body[data-page="home"] .hero h1 { font-size: clamp(1.4rem, 3.5vw, 3.4rem); }
+@media (max-width: 760px) {
+  body[data-page="home"] .hero h1 { font-size: 1.2rem; }
+}
+.purchase-options { display: flex; flex-wrap: wrap; gap: 0 10px; }
