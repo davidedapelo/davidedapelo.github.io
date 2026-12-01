@@ -11,7 +11,7 @@
     const savedLanguage = localStorage.getItem("language");
     if (savedLanguage) document.documentElement.lang = savedLanguage;
   </script>
-  <link rel="stylesheet" href="/style.css?v=9">
+  <link rel="stylesheet" href="/style.css?v=10">
   <style>
     .book-page .book-card { grid-template-columns: minmax(0, 390px) minmax(0, 1fr); }
     .book-gallery { min-width: 0; }
@@ -82,10 +82,13 @@
           <h2 data-i18n="book.aboutHeading">About the book</h2>
           <p data-i18n="book.about1">Snow White has to run. Seven miners give her shelter. Then diamonds, spies, an explosion, a media empire and a peaceful revolution complicate the traditional story.</p>
           <p data-i18n="book.aboutAge">A full-colour picture book for children aged 4–6.</p>
-          <a class="button" href="https://www.thegreatbritishbookshop.co.uk/products/snow-white-for-president" target="_blank" rel="noopener" data-i18n="book.buyButton">Buy</a>
+          <div class="purchase-options">
+            <a class="button" href="https://www.amazon.co.uk/dp/1919226710" target="_blank" rel="noopener" data-i18n="buy.amazon">Paperback – Amazon</a>
+            <a class="button" href="https://www.thegreatbritishbookshop.co.uk/products/snow-white-for-president" target="_blank" rel="noopener" data-i18n="buy.large">Large-format paperback – The Great British Bookshop</a>
+          </div>
 
           <section class="book-details" aria-labelledby="book-details-heading">
-            <h3 id="book-details-heading" data-i18n="book.detailsHeading">Book details</h3>
+            <h3 id="book-details-heading" data-i18n="book.largeDetails">Large-format edition details</h3>
             <dl class="book-details-list">
               <div><dt data-i18n="book.ageLabel">Age</dt><dd data-i18n="book.ageValue">4–6 years</dd></div>
               <div><dt data-i18n="book.formatLabel">Format</dt><dd data-i18n="book.formatValue">Full-colour picture book</dd></div>
@@ -155,6 +158,6 @@
     })();
   </script>
   <script src="/theme.js"></script>
-  <script src="/language.js?v=7"></script>
+  <script src="/language.js?v=8"></script>
 </body>
 </html>
