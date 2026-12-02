@@ -11,7 +11,7 @@
     const savedLanguage = localStorage.getItem("language");
     if (savedLanguage) document.documentElement.lang = savedLanguage;
   </script>
-  <link rel="stylesheet" href="/style.css?v=10">
+  <link rel="stylesheet" href="/style.css?v=11">
   <style>
     .book-page .book-card { grid-template-columns: minmax(0, 390px) minmax(0, 1fr); }
     .book-gallery { min-width: 0; }
@@ -55,7 +55,7 @@
     <section class="hero wrap">
       <a class="back-link" href="/" data-i18n="book.back">← All books</a>
       <p class="eyebrow" data-i18n="book.type">Picture book</p>
-      <h1>Snow White<br>for President</h1>
+      <h1>Snow White for President</h1>
       <div class="book-meta">
         <p class="lede" data-i18n="book.teaser">A familiar fairy tale takes an unexpected turn.</p>
       </div>
@@ -88,17 +88,30 @@
           </div>
 
           <section class="book-details" aria-labelledby="book-details-heading">
-            <h3 id="book-details-heading" data-i18n="book.largeDetails">Large-format edition details</h3>
+            <h2 id="book-details-heading" data-i18n="book.detailsHeading">Book details</h2>
             <dl class="book-details-list">
               <div><dt data-i18n="book.ageLabel">Age</dt><dd data-i18n="book.ageValue">4–6 years</dd></div>
               <div><dt data-i18n="book.formatLabel">Format</dt><dd data-i18n="book.formatValue">Full-colour picture book</dd></div>
-              <div><dt data-i18n="book.dimensionsLabel">Dimensions</dt><dd>297 × 297 mm</dd></div>
-              <div><dt data-i18n="book.lengthLabel">Print length</dt><dd data-i18n="book.lengthValue">29 pages</dd></div>
+              <div><dt data-i18n="book.lengthLabel">Print length</dt><dd data-i18n="book.lengthValue">30 pages</dd></div>
               <div><dt data-i18n="book.languageLabel">Language</dt><dd data-i18n="book.languageValue">English</dd></div>
-              <div><dt>ISBN-13</dt><dd>978-1-9192267-0-5</dd></div>
-              <div><dt data-i18n="book.dateLabel">Publication date</dt><dd data-i18n="book.dateValue">30 October 2026</dd></div>
               <div><dt data-i18n="book.publisherLabel">Publisher</dt><dd>Davide Dapelo</dd></div>
             </dl>
+          </section>
+          <section class="book-details" aria-labelledby="editions-heading">
+            <h2 id="editions-heading" data-i18n="book.editionsHeading">Editions</h2>
+            <h3 data-i18n="book.standardDetails">Paperback</h3>
+            <dl class="book-details-list">
+              <div><dt data-i18n="book.dimensionsLabel">Dimensions</dt><dd>216 × 216 mm</dd></div>
+              <div><dt>ISBN-13</dt><dd>978-1-9192267-1-2</dd></div>
+            </dl>
+            <div class="book-details">
+              <h3 data-i18n="book.largeDetails">Large paperback</h3>
+              <dl class="book-details-list">
+                <div><dt data-i18n="book.dimensionsLabel">Dimensions</dt><dd>297 × 297 mm</dd></div>
+                <div><dt>ISBN-13</dt><dd>978-1-9192267-0-5</dd></div>
+                <div><dt data-i18n="book.dateLabel">Publication date</dt><dd data-i18n="book.dateValue">30 October 2026</dd></div>
+              </dl>
+            </div>
           </section>
         </div>
       </article>
@@ -158,6 +171,6 @@
     })();
   </script>
   <script src="/theme.js"></script>
-  <script src="/language.js?v=9"></script>
+  <script src="/language.js?v=10"></script>
 </body>
 </html>
