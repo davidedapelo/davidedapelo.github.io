@@ -47,7 +47,7 @@
   panel.setAttribute("aria-labelledby","consent-title");
   panel.lang = "en";
   panel.hidden = true;
-  panel.innerHTML = '<h2 id="consent-title">Your privacy choices</h2><p>With your permission, we use Meta Pixel and advertising cookies to measure ads and personalise advertising on Meta. Meta receives information about page visits and clicks to the bookseller. This choice is for adults (18+); otherwise choose Reject. You can use the entire site without accepting. <a href="/privacy/">Privacy and cookie notice</a>.</p><div class="consent-actions"><button type="button" data-choice="accept">Accept advertising cookies</button><button type="button" data-choice="reject">Reject advertising cookies</button></div>';
+  panel.innerHTML = '<h2 id="consent-title">Your privacy choices</h2><p>I use Meta advertising cookies to measure and improve my own book ads on Facebook and Instagram. Your choice does not affect your experience on this website. Adults (18+) only. <a href="/privacy/">Privacy and cookie notice</a>.</p><div class="consent-actions"><button type="button" data-choice="accept">Accept advertising cookies</button><button type="button" data-choice="reject">Reject advertising cookies</button></div>';
   document.body.appendChild(panel);
   let opener = null;
   function show(trigger) {
